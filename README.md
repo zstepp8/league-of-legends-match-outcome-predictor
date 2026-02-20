@@ -5,7 +5,7 @@ The scraper class collects the match data from 3000 matches (10 most recent matc
 
 Usage:
 
-If you want to scrape the dataset yourself (You can also just download the 3 json files included in this directory to use my scraped dataset):
+If you want to scrape the dataset yourself (You can also just download the 3 json files included in this directory to use my scraped dataset and skip this step):
 - Inside the scraper class, set the RiotAPIKey variable to your riot api key.
 - Create a scraper object and call getChallengerPlayers()
 - Grab all the puuids from the returned json file.
